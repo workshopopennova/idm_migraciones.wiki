@@ -2,7 +2,7 @@
 </p>
 <h1 align="center">Red Hat Identity Management</h1>
 <p align="center">
-Workshop elaborado para el cliente MEF
+Workshop elaborado para el cliente MIGRACIONES
 <br><a href="https://www.redhat.com"><strong>Red Hat</strong></a>
   <br>
   <br>
