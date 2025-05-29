@@ -124,7 +124,7 @@ Ahora podemos instalar los modulos de dns y el cliente idm
 
 Una vez instalado los paquetes necesarios para el servidor Red Hat IDM procedemos a configurar el servicio, para ello primero debemos validar que el servidor cumpla una resolución de nombres básica con el comando `dig`
 
-`# dig +short idm.domain05.net
+`# dig +short idm.domain05.net`
 
 En caso de no contar un registro DNS podemos utilizar el registro local en el archivo `/etc/hosts` para cumplir con el proceso de instalación hasta que el administrador de red cree el registro en el DNS corporativo
 
