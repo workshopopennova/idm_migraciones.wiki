@@ -139,6 +139,7 @@ Para configurar el sistema usamos el tool `ipa-server-install` el cual realiza l
 `
 `# ipa-server-install --realm=DOMAIN05.NET --domain=domain05.net --netbios-name=DOMAIN05 --ds-password=Passw0rd$ --admin-password=Passw0rd$ --hostname=idm.domain05.net --ip-address=192.168.100.51 --setup-dns --forwarder 192.168.100.200 --reverse-zone=100.168.192.in-addr.arpa --idstart=60000 --idmax=10000000 --allow-zone-overlap --no-ntp`
 
+
 De ser necesario, volver a configurar las reglas de firewall
 <br>`# firewall-cmd --permanent --add-service=http`
 <br>`# firewall-cmd --permanent --add-service=https`
