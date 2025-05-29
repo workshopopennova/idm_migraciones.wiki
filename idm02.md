@@ -109,7 +109,6 @@ Al validar la disponibilidad de los repositorios se podrá activar el módulo de
 Finalmente, el proceso de instalación se podrá iniciar con el comando:
 
 `# dnf module install idm:DL1/server`
-`# dnf module install idm:DL1/dns`
 
 Considerar que el proceso de instalación puede realizarse con diferentes módulos además del servidor base, también existen otros módulos:
 <br>- server
