@@ -23,13 +23,12 @@
 </p>
 
 <strong>Requisitos:</strong>
-<br><strong>- Sistema Operativo RHEL 8.2</strong>
-<br><strong>- Alumno 01:</strong><br>  - idm: 192.168.100.11 client: 192.168.100.21
-<br><strong>- Alumno 02:</strong><br>  - idm: 192.168.100.12 client: 192.168.100.22
-<br><strong>- Alumno 03:</strong><br>  - idm: 192.168.100.13 client: 192.168.100.23
-<br><strong>- Alumno 04:</strong><br>  - idm: 192.168.100.14 client: 192.168.100.24
-<br><strong>- Alumno 05:</strong><br>  - idm: 192.168.100.15 client: 192.168.100.25
-<br><strong>- Alumno 05:</strong><br>  - idm: 192.168.100.16 client: 192.168.100.26
+<br><strong>- Sistema Operativo RHEL 8</strong>
+<br><strong>- Alumno 01:</strong><br>  - idm: 192.168.100.51 client: 192.168.100.52
+<br><strong>- Alumno 02:</strong><br>  - idm: 192.168.100.61 client: 192.168.100.62
+<br><strong>- Alumno 03:</strong><br>  - idm: 192.168.100.71 client: 192.168.100.72
+<br><strong>- Alumno 04:</strong><br>  - idm: 192.168.100.81 client: 192.168.100.82
+<br><strong>- Alumno 05:</strong><br>  - idm: 192.168.100.91 client: 192.168.100.92
 </p>
 
 <h3><strong>## Instalación del cliente Red Hat IDM</strong></h3>
@@ -46,14 +45,14 @@ En caso de no contar con una suscripción activa, se puede utilizar un repositor
 [BaseOS]
 name=BaseOS
 enabled=1
-baseurl=ftp://192.168.100.203/rhel82/BaseOS
+baseurl=ftp://192.168.100.203/rhel810/BaseOS
 gpgcheck=1
 gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-redhat-release
 ###
 [AppStream]
 name=AppStream
 enabled=1
-baseurl=ftp://192.168.100.203/rhel82/AppStream
+baseurl=ftp://192.168.100.203/rhel810/AppStream
 gpgcheck=1
 gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-redhat-release
 ###
