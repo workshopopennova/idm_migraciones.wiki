@@ -215,15 +215,6 @@ done
 Tips de Linux: Apoyese en la directirva GREP para filtrar usuarios, `grep  '^[A-L]'`
 
 
-
-
-<h3><br><strong>## Gestión por Rest APIs</strong></h3>
-
-El instructor demostrara la creación de un usuario apoyándose en los REST APIs disponibles en la plataforma con el material disponible ejecutando el comando
-
-`# git clone https://github.com/workshopopennova/examples.git`
-
-
-<p><br><a href="idm">volver</a></p>
+<p><br><a href="Home">volver</a></p>
 
 
