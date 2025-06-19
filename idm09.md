@@ -92,18 +92,10 @@ gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-redhat-release
 ```
 
 
-Documentamos la version actual de IDM
-```
-# rpm -qa | grep ipa-server
-ipa-server-dns-4.8.4-7.module+el8.2.0+6046+aaa49f96.noarch
-ipa-server-common-4.8.4-7.module+el8.2.0+6046+aaa49f96.noarch
-ipa-server-4.8.4-7.module+el8.2.0+6046+aaa49f96.x86_64
-```
-
 Realizamos la actualización de rpms
 
 ```
-# yum update -y
+# yum update -y --nobest
 ```
 
 Luego ejecutamos el comando ipa-server-upgrade
@@ -186,13 +178,9 @@ Finalmente en caso sea necesario, reiniciar el servidor(Actualizaciones de Kerne
 # reboot
 ```
 
-Volver a validar el versionamiento del IDM y el status de los servicios
+Validamos los servicios de IDM
 
 ```
-# rpm -qa | grep ipa-server
-ipa-server-common-4.8.7-12.module+el8.3.0+8222+c1bff54a.noarch
-ipa-server-4.8.7-12.module+el8.3.0+8222+c1bff54a.x86_64
-ipa-server-dns-4.8.7-12.module+el8.3.0+8222+c1bff54a.noarch
 # ipactl status
 Directory Service: RUNNING
 krb5kdc Service: RUNNING
