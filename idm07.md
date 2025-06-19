@@ -156,55 +156,6 @@ Ahora intentemos volver a iniciar un terminal al cliente IDM
 <br>Cree una regla de acceso que permita a su usuario personal ingresar a su cliente IDM, valide su correcto uso
 <br>-
 
-<h3><strong>Laboratorio</strong></h3>
-<br>Con lo aprendido en el workshop registre el equipo NODE 192.168.100.(30+X) en su plataforma IDM e instale el servicio vsftpd, recuerde que las reglas HBAC default deben estar desactivadas para efectos del laboratorio.
-<br>El servicio vsftpd debera funcionar con los usuarios del IDM(haga las pruebas con su usuario personal) y solo debera permitir los servicios basicos necesarios para el vsftpd
-
-<br>Instale el servicio VSFTPD en el server NODE
-<br>
-<br># yum install -y vsftpd
-<br># systemctl start vsftpd
-<br># systemctl enable vsftpd
-<br># firewall-cmd --permanent --add-service=ftp
-<br># firewall-cmd --reload
-<br># su - andy.reyes
-<br># touch file01
-<br># touch file02
-<br># touch file03
-<br>
-
-<br>Crear la regla de HBAC con la siguiente estructura
-<br>Quien=usuario de prueba
-<br>Donde=node.domain01.net
-<br>Servicios=vsftpd
-
-
-<br>Pruebas desde otro equipo
-<br>
-<br># yum install -y ftp
-<br># ftp 192.168.100.(30+X)
-<br>Ingresamos las credenciales del usuario de prueba
-<br>Ejecutamos dir o ls
-
-```
-[root@client ~]# ftp 192.168.100.38
-Connected to 192.168.100.38 (192.168.100.38).
-220 (vsFTPd 3.0.3)
-Name (192.168.100.38:root): andy.reyes
-331 Please specify the password.
-Password:
-230 Login successful.
-Remote system type is UNIX.
-Using binary mode to transfer files.
-ftp> ls
-227 Entering Passive Mode (192,168,100,38,68,88).
-150 Here comes the directory listing.
--rw-rw-r--    1 60001    60001           0 Mar 15 23:55 file01
--rw-rw-r--    1 60001    60001           0 Mar 15 23:55 file02
--rw-rw-r--    1 60001    60001           0 Mar 15 23:55 file03
-226 Directory send OK.
-ftp> exit
-```
 
 <p><br><a href="Home">volver</a></p>
 
