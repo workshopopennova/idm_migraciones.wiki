@@ -71,11 +71,24 @@ The ipa-restore command was successful
 
 <h3><strong>## Actualización de la plataforma</strong></h3>
 
-Para actualizar la plataforma de IDM podemos apoyarnos en la suscripcion o en un repositorio con un nivel de actualizacion superior al que se tiene implementado, el instructor proporcionara un script de registro en el servidor satellite
+Para actualizar la plataforma de IDM debemos obtener actualizaciones de algún sistema como la suscripción de redhat, sistema Satellite o un repositorio custom, para ello se entrega el siguiente repositorio con actualizaciones el cual debera crear
 
 ```
-# rm -rf /etc/yum.repos.d/rhel.repo
-# script
+# vi /etc/yum.repos.d/updates.repo
+[BaseOSupdates]
+name=BaseOSupdates
+enabled=1
+baseurl=ftp://192.168.100.203/updates/rhel-8-for-x86_64-baseos-rpms
+gpgcheck=1
+gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-redhat-release
+###
+[AppStreamupdates]
+name=AppStreamupdates
+enabled=1
+baseurl=ftp://192.168.100.203/updates/rhel-8-for-x86_64-appstream-rpms
+gpgcheck=1
+gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-redhat-release
+###
 ```
 
 
