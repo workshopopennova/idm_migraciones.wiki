@@ -44,11 +44,6 @@ Ingresamos los datos del nuevo usuario
 Verificamos que el usuario este creado
 <p align="center"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/idm404.png?raw=true"></p>
 
-Para sistemas compatibles con PAM, puede agregar la siguiente linea a los archivos `/etc/pam.d/system-auth` y `/etc/pam.d/password-auth`
-
-```
-session   required      pam_mkhomedir.so skel=/etc/skel umask=0002
-```
 
 
 <h3><br><strong>## Creación de un usuario vía CLI</strong></h3>
